@@ -44,6 +44,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun BrowserScreen(selectedTree: Uri?, chooseFolder: () -> Unit) {
     val context = androidx.compose.ui.platform.LocalContext.current
