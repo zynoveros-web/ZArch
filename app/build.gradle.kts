@@ -5,24 +5,24 @@ plugins {
 }
 android {
     namespace = "studio.over.zarchiverx"
-    compileSdk = 35
+    compileSdk = 36
     defaultConfig {
         applicationId = "studio.over.zarchiverx"
         minSdk = 26
-        targetSdk = 35
+        targetSdk = 36
         versionCode = 1
         versionName = "0.1.0"
     }
     buildFeatures { compose = true }
 }
 dependencies {
-    implementation("androidx.core:core-ktx:1.15.0")
-    implementation("androidx.activity:activity-compose:1.10.1")
-    implementation("androidx.documentfile:documentfile:1.0.1")
-    implementation(platform("androidx.compose:compose-bom:2025.03.00"))
+    implementation("androidx.core:core-ktx:1.17.0")
+    implementation("androidx.activity:activity-compose:1.11.0")
+    implementation("androidx.documentfile:documentfile:1.1.0")
+    implementation(platform("androidx.compose:compose-bom:2026.01.00"))
     implementation("androidx.compose.ui:ui")
     implementation("androidx.compose.foundation:foundation")
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
-    implementation("top.yukonga.miuix.kmp:miuix-ui-android:0.9.5-rc04")
+    implementation("top.yukonga.miuix.kmp:miuix-ui-android:0.9.5-rc07")
 }
